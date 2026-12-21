@@ -22,6 +22,11 @@ document.getElementById("res").innerText = a + b;
 function division() {
 let a = Number(document.getElementById("num1").value);
 let b = Number(document.getElementById("num2").value);
+
+if (b === 0) {
+    document.getElementById("res").innerText = "Error: Division by zero";
+    return;
+}
 document.getElementById("res").innerText = a / b;
 }
 function sub() {
